@@ -8,6 +8,7 @@ const svgEl = document.getElementById('parity-chart');
 const chainStatus = document.getElementById('chain-status');
 const chainListEl = document.getElementById('chain-list');
 const missingTeamsEl = document.getElementById('missing-teams');
+const seasonNoteEl = document.getElementById('season-note');
 
 async function loadSeason(year) {
     const response = await fetch(`data/${year}.json`);
@@ -39,6 +40,10 @@ async function loadSeason(year) {
         chainListEl.textContent = '';
         missingTeamsEl.textContent = '';
     }
+
+    // Optional per-season footnote (e.g. PK-shootout caveat for the
+    // 2020 Challenge Cup). Falls back to nothing for normal seasons.
+    seasonNoteEl.textContent = seasonData.note || '';
 }
 
 function getYearFromHash() {

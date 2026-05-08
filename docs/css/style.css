@@ -125,6 +125,17 @@ main {
     color: #999;
 }
 
+#season-note {
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+#season-note:empty {
+    display: none;
+}
+
 footer {
     text-align: center;
     padding: 16px;

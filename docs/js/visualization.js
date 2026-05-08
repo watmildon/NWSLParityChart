@@ -115,7 +115,7 @@ function renderFullCircle(svgEl, seasonData, parityResult, teamMap) {
     drawCenterLogo(svgEl, chain.slice(0, teamCount));
 
     // Title
-    drawTitle(svgEl, `The ${seasonData.season} NWSL Circle of Parity`);
+    drawTitle(svgEl, seasonData.title || `The ${seasonData.season} NWSL Circle of Parity`);
 }
 
 /**
@@ -176,7 +176,7 @@ function renderPartial(svgEl, seasonData, parityResult, teamMap) {
     drawCenterLogo(svgEl, chain);
 
     // Title
-    drawTitle(svgEl, `The ${seasonData.season} NWSL Circle of Parity`);
+    drawTitle(svgEl, seasonData.title || `The ${seasonData.season} NWSL Circle of Parity`);
 
     // Unchained teams shown as a cluster below the circle
     if (placeholders.length > 0) {

@@ -1,0 +1,220 @@
+{
+  "season": "2020 Challenge Cup",
+  "title": "The 2020 NWSL Challenge Cup",
+  "note": "Three of the four quarterfinals ended 0-0 in regulation and were decided on penalty kicks. PK shootout winners are counted as wins here; without them, the longest cycle is 7 of 8 teams (Seattle excluded).",
+  "teams": [
+    {
+      "id": "CHI",
+      "name": "Chicago Red Stars",
+      "color": "#C8102E",
+      "logo": "assets/logos/CHI-2017.png"
+    },
+    {
+      "id": "HOU",
+      "name": "Houston Dash",
+      "color": "#F26722",
+      "logo": "assets/logos/HOU-2014.png"
+    },
+    {
+      "id": "NC",
+      "name": "North Carolina Courage",
+      "color": "#003DA5",
+      "logo": "assets/logos/NC-2017.png"
+    },
+    {
+      "id": "NJY",
+      "name": "Sky Blue FC",
+      "color": "#0C2340",
+      "logo": "assets/logos/SKYBLUE-2013.png"
+    },
+    {
+      "id": "POR",
+      "name": "Portland Thorns FC",
+      "color": "#A4162F",
+      "logo": "assets/logos/POR-2018.png"
+    },
+    {
+      "id": "SEA",
+      "name": "OL Reign",
+      "color": "#1F2D5C",
+      "logo": "assets/logos/SEA-2020.png"
+    },
+    {
+      "id": "UTA",
+      "name": "Utah Royals FC",
+      "color": "#FFD700",
+      "logo": "assets/logos/UTA-2018.png"
+    },
+    {
+      "id": "WAS",
+      "name": "Washington Spirit",
+      "color": "#C8102E",
+      "logo": "assets/logos/WAS-2013.png"
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "results": [
+        {
+          "winner": "NC",
+          "loser": "POR",
+          "date": "2020-06-27",
+          "score": "2-1"
+        },
+        {
+          "winner": "WAS",
+          "loser": "CHI",
+          "date": "2020-06-28",
+          "score": "2-1"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "results": [
+        {
+          "winner": "NC",
+          "loser": "WAS",
+          "date": "2020-07-02",
+          "score": "2-0"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "results": [
+        {
+          "winner": "UTA",
+          "loser": "NJY",
+          "date": "2020-07-04",
+          "score": "1-0"
+        },
+        {
+          "winner": "NC",
+          "loser": "CHI",
+          "date": "2020-07-05",
+          "score": "1-0"
+        },
+        {
+          "winner": "HOU",
+          "loser": "SEA",
+          "date": "2020-07-05",
+          "score": "2-0"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "results": [
+        {
+          "winner": "SEA",
+          "loser": "UTA",
+          "date": "2020-07-08",
+          "score": "1-0"
+        },
+        {
+          "winner": "NJY",
+          "loser": "HOU",
+          "date": "2020-07-09",
+          "score": "2-0"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "results": [
+        {
+          "winner": "WAS",
+          "loser": "HOU",
+          "date": "2020-07-12",
+          "score": "1-0"
+        },
+        {
+          "winner": "CHI",
+          "loser": "UTA",
+          "date": "2020-07-13",
+          "score": "1-0"
+        },
+        {
+          "winner": "NC",
+          "loser": "NJY",
+          "date": "2020-07-14",
+          "score": "2-0"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "results": [
+        {
+          "winner": "POR",
+          "loser": "NC",
+          "date": "2020-07-17",
+          "score": "1-0"
+        },
+        {
+          "winner": "NJY",
+          "loser": "WAS",
+          "date": "2020-07-18",
+          "score": "0-0 (PK)"
+        },
+        {
+          "winner": "HOU",
+          "loser": "UTA",
+          "date": "2020-07-18",
+          "score": "0-0 (PK)"
+        },
+        {
+          "winner": "CHI",
+          "loser": "SEA",
+          "date": "2020-07-19",
+          "score": "0-0 (PK)"
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "results": [
+        {
+          "winner": "HOU",
+          "loser": "POR",
+          "date": "2020-07-22",
+          "score": "1-0"
+        },
+        {
+          "winner": "CHI",
+          "loser": "NJY",
+          "date": "2020-07-23",
+          "score": "3-2"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "results": [
+        {
+          "winner": "HOU",
+          "loser": "CHI",
+          "date": "2020-07-26",
+          "score": "2-0"
+        }
+      ]
+    }
+  ],
+  "parityResult": {
+    "type": "cycle",
+    "chain": [
+      "SEA",
+      "UTA",
+      "NJY",
+      "HOU",
+      "POR",
+      "NC",
+      "WAS",
+      "CHI",
+      "SEA"
+    ],
+    "missingTeams": []
+  }
+}
